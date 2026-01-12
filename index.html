@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Simple Excel → Text</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="card">
+            <h1>Excel → Text Converter</h1>
+
+            <div class="row">
+                <label for="excelFile">Choose Excel file</label>
+                <input id="excelFile" type="file" accept=".xlsx,.xls,.csv" />
+            </div>
+
+            <div class="row buttons">
+                <button id="uploadBtn">Convert</button>
+                <button id="downloadBtn" disabled>Download .txt</button>
+            </div>
+
+            <div id="status" class="status">No file selected</div>
+
+            <label for="previewText">Preview</label>
+            <textarea id="previewText" readonly placeholder="Converted text will appear here"></textarea>
+
+            <p class="hint">Note: If the page is opened via <code>file://</code> some browsers block the XLSX CDN. Use a simple local server if conversion fails.</p>
+        </main>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
